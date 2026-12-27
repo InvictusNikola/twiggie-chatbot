@@ -52,7 +52,7 @@ def shop_session():
 
 @mcp.tool()
 def search_restaurants(
-    query: Annotated[str, Field(description="Dish or restaurant words, like 'paneer biryani'. Empty for anything")] = "",
+    query: Annotated[str, Field(description="Dish or restaurant name, like 'paneer biryani'. Not taste words like 'spicy'. Empty for anything")] = "",
     cuisine: Annotated[str | None, Field(description="South Indian, North Indian, Chinese, Street Food, Healthy, Seafood, Biryani or Desserts")] = None,
     veg_only: bool = False,
     max_price: Annotated[int | None, Field(gt=0, description="Rupees per dish. Defaults to the user's budget")] = None,

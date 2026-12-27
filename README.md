@@ -4,7 +4,7 @@ Order food by chatting. Built for India AI Open, Round 2, AI Engineer (Build).
 
 Three parts: the Twiggy commerce API, an MCP server on top of it, and Genie, a web chat agent that uses the same MCP tools.
 
-**Live:** ADD_YOUR_RENDER_LINK (on a free plan, so the first load can take about a minute)
+**Live:** https://twiggy-genie-czsc.onrender.com (on a free plan, so the first load can take about a minute)
 
 ## Test logins
 
@@ -35,12 +35,12 @@ Run the tests with `python -m pytest`. They need no API key.
 The endpoint is `/mcp` (Streamable HTTP) and needs a bearer token. Get a test token for a fresh user:
 
 ```
-curl -X POST https://YOUR-APP/api/eval/token -H "Content-Type: application/json" -d '{"diet": "veg", "allergens": ["peanut"], "city": "Bengaluru", "budget": 500}'
+curl -X POST https://twiggy-genie-czsc.onrender.com/api/eval/token -H "Content-Type: application/json" -d '{"diet": "veg", "allergens": ["peanut"], "city": "Bengaluru", "budget": 500}'
 ```
 
-MCP Inspector: run `npx @modelcontextprotocol/inspector`, choose Streamable HTTP, enter `https://YOUR-APP/mcp` and add the header `Authorization: Bearer <token>`.
+MCP Inspector: run `npx @modelcontextprotocol/inspector`, choose Streamable HTTP, enter `https://twiggy-genie-czsc.onrender.com/mcp` and add the header `Authorization: Bearer <token>`.
 
-Claude Code: `claude mcp add --transport http twiggy https://YOUR-APP/mcp --header "Authorization: Bearer <token>"`
+Claude Code: `claude mcp add --transport http twiggy https://twiggy-genie-czsc.onrender.com/mcp --header "Authorization: Bearer <token>"`
 
 Tools: `search_restaurants`, `get_menu`, `add_to_cart`, `view_cart`, `preview_order`, `place_order`, `track_order`, `cancel_order`.
 
@@ -82,5 +82,5 @@ Not run yet.
 | Step | What AI did | What I did |
 |---|---|---|
 | Planning | Claude explained the brief and checked the dataset for traps | Chose the stack, the agent design and the bonus |
-| Code | Claude drafted the backend, MCP server, agent, chat page, tests and eval script | Ran it, deployed it, TODO: list what you changed |
-| Docs | Claude drafted this README and ARCHITECTURE.md | TODO |
+| Code | Claude drafted the backend, MCP server, agent, chat page, tests and eval script | Set it up on Windows, pushed it to GitHub, deployed it on Render |
+| Docs | Claude drafted this README and ARCHITECTURE.md | Supplied the live link |

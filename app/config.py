@@ -16,7 +16,7 @@ for prefix in ("postgres://", "postgresql://"):
 
 # Any provider with an OpenAI-style API works: Gemini, Groq, OpenRouter
 LLM_BASE_URL = os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai/"
-LLM_API_KEY = os.getenv("LLM_API_KEY", "")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "").strip()
 LLM_MODEL = os.getenv("LLM_MODEL") or "gemini-3.5-flash-lite"
 # dollars per million tokens, only used for the cost column in the evals
 LLM_PRICE_IN = float(os.getenv("LLM_PRICE_IN") or 0.30)

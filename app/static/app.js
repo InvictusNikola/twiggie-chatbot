@@ -90,14 +90,19 @@ async function showApp() {
   $("login-page").hidden = true;
   $("app-page").hidden = false;
   $("messages").replaceChildren();
-  await api("/chat", { method: "DELETE" });
   say("Hi! What would you like to eat? English, Hindi or Hinglish all work.");
+  await clearChat();
   showCart(await api("/cart"));
   watchOrder();
   $("chat-input").focus();
 }
 
 // ---------- chat ----------
+
+function clearChat() {
+  // an old chat that stays is not worth breaking the page for
+  return api("/chat/clear", { method: "POST" }).catch(console.warn);
+}
 
 function show(node) {
   $("messages").append(node);
@@ -178,9 +183,9 @@ async function streamChat(message, onEvent) {
 }
 
 $("new-chat").onclick = async () => {
-  await api("/chat", { method: "DELETE" });
   $("messages").replaceChildren();
   say("Fresh start. What would you like?");
+  await clearChat();
 };
 
 // ---------- cart and order panel ----------

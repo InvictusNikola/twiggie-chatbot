@@ -167,8 +167,9 @@ def chat(body: ChatIn, token: str = Depends(bearer_token), user: User = Depends(
     return StreamingResponse(events(), media_type="text/event-stream", headers={"Cache-Control": "no-cache"})
 
 
-@router.delete("/chat", status_code=204)
+@router.post("/chat/clear")
 def clear_chat(user: User = Depends(current_user), session: Session = Depends(get_session)):
     if saved := session.get(Chat, user.id):
         session.delete(saved)
         session.commit()
+    return {"cleared": True}
