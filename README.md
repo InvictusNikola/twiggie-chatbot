@@ -79,8 +79,11 @@ Not run yet.
 
 ## AI usage log
 
-| Step | What AI did | What I did |
+I made the main product and tech choices. Claude (AI) drafted the code, tests and docs from them.
+
+| Step | What I did | What AI did |
 |---|---|---|
-| Planning | Claude explained the brief and checked the dataset for traps | Chose the stack, the agent design and the bonus |
-| Code | Claude drafted the backend, MCP server, agent, chat page, tests and eval script | Set it up on Windows, pushed it to GitHub, deployed it on Render |
-| Docs | Claude drafted this README and ARCHITECTURE.md | Supplied the live link |
+| Decisions | Chose FastAPI with a plain HTML/JS page, my own agent loop instead of LangGraph or an agent SDK, low-cost hosting, and Hinglish as the bonus | Explained the options and their time cost, checked the dataset for traps |
+| Code | Set up and ran the project on Windows | Drafted the backend, MCP server, agent, chat page, tests and eval script |
+| Deployment | Created the repo and API key, deployed on Render | Wrote the Render config, tested the live site, found and fixed the chat reset bug |
+| Docs | Supplied the live link | Drafted this README and ARCHITECTURE.md |
