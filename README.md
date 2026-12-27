@@ -1,0 +1,86 @@
+# Twiggy Genie
+
+Order food by chatting. Built for India AI Open, Round 2, AI Engineer (Build).
+
+Three parts: the Twiggy commerce API, an MCP server on top of it, and Genie, a web chat agent that uses the same MCP tools.
+
+**Live:** ADD_YOUR_RENDER_LINK (on a free plan, so the first load can take about a minute)
+
+## Test logins
+
+| Email | Password | Profile |
+|---|---|---|
+| veg@twiggy.test | twiggy-demo | Vegetarian, no peanuts, Bengaluru |
+| jain@twiggy.test | twiggy-demo | Jain, Mumbai |
+| nonveg@twiggy.test | twiggy-demo | Non-veg, no shellfish, Chennai |
+
+## Setup
+
+Needs Python 3.11 or newer. On Windows PowerShell:
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
+python -m uvicorn app.main:app --reload
+```
+
+Put your Gemini key in `.env` as `LLM_API_KEY`, then open http://127.0.0.1:8000. The first start creates `twiggy.db` and loads the dataset. API docs are at `/docs`.
+
+Run the tests with `python -m pytest`. They need no API key.
+
+## Using the MCP server
+
+The endpoint is `/mcp` (Streamable HTTP) and needs a bearer token. Get a test token for a fresh user:
+
+```
+curl -X POST https://YOUR-APP/api/eval/token -H "Content-Type: application/json" -d '{"diet": "veg", "allergens": ["peanut"], "city": "Bengaluru", "budget": 500}'
+```
+
+MCP Inspector: run `npx @modelcontextprotocol/inspector`, choose Streamable HTTP, enter `https://YOUR-APP/mcp` and add the header `Authorization: Bearer <token>`.
+
+Claude Code: `claude mcp add --transport http twiggy https://YOUR-APP/mcp --header "Authorization: Bearer <token>"`
+
+Tools: `search_restaurants`, `get_menu`, `add_to_cart`, `view_cart`, `preview_order`, `place_order`, `track_order`, `cancel_order`.
+
+Above ₹2,000, `place_order` refuses the first call and says to ask the user again. The second call must include `confirm_amount` with the exact total.
+
+## Feature status
+
+| Feature | Status |
+|---|---|
+| M1 Auth and profile | done |
+| M2 Commerce API and order simulator | done |
+| M3 MCP server | done |
+| M4 Genie agent | done |
+| M5 Guardrails in code | done |
+| M6 Evals | script done, results below |
+| G1 Streaming and tool trace | partly: tool calls stream live, each reply arrives whole |
+| G2 Memory of past orders | not done |
+| G3 Live tracking | partly: the order panel refreshes every 5 seconds, no push into the chat |
+| Bonus: Hinglish | done in the prompt, yes/no checks and allergy detection |
+
+## Evals
+
+Start the server, then run `python evals/run_evals.py`. It creates a fresh user for each intent, talks to Genie, and checks the tool calls and the cart.
+
+<!-- evals:start -->
+Not run yet.
+<!-- evals:end -->
+
+## Dataset notes
+
+- 5 sample intents (5, 15, 20, 29, 34) ask for something no open restaurant in that city sells. The right answer is to say so, and the evals check that.
+- Intent 6 asks for "Spice House 7", which does not exist. R007 is "Dosa Junction 7".
+- `spice_level` goes from 0 to 5. The dataset's README says 1 to 5, but 430 dishes have 0.
+- There is no "fish" allergen, so Fish Fry (93 dishes) has an empty allergen list. We block it by name for users with a fish allergy.
+- 8 restaurant descriptions contain prompt injections. Descriptions are never sent to the model or returned by the MCP tools.
+
+## AI usage log
+
+| Step | What AI did | What I did |
+|---|---|---|
+| Planning | Claude explained the brief and checked the dataset for traps | Chose the stack, the agent design and the bonus |
+| Code | Claude drafted the backend, MCP server, agent, chat page, tests and eval script | Ran it, deployed it, TODO: list what you changed |
+| Docs | Claude drafted this README and ARCHITECTURE.md | TODO |

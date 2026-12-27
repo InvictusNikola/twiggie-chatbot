@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twiggy Genie</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main id="login-page">
+    <h1>Twiggy Genie</h1>
+    <p>Tell Genie what you feel like eating. It finds food that fits your diet, allergies and budget.</p>
+    <form id="auth-form">
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Password <input name="password" type="password" minlength="8" required></label>
+      <div id="signup-fields" hidden>
+        <label>City
+          <select name="city">
+            <option>Bengaluru</option><option>Mumbai</option><option>Delhi</option>
+            <option>Hyderabad</option><option>Chennai</option><option>Pune</option>
+          </select>
+        </label>
+        <label>Address <input name="address" placeholder="Flat, street, area"></label>
+        <label>Diet
+          <select name="diet">
+            <option value="veg">Vegetarian</option><option value="jain">Jain</option>
+            <option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option>
+          </select>
+        </label>
+        <fieldset id="allergens"><legend>Allergies</legend></fieldset>
+        <label>Usual budget (₹) <input name="budget" type="number" value="500" min="1"></label>
+      </div>
+      <button id="auth-button">Log in</button>
+      <p id="auth-error" class="error" role="alert"></p>
+    </form>
+    <button id="auth-switch" class="link">New here? Create an account</button>
+    <div class="demo">
+      <span>Or try a demo account:</span>
+      <button data-demo="veg">Veg, no peanuts</button>
+      <button data-demo="jain">Jain</button>
+      <button data-demo="nonveg">Non-veg, no shellfish</button>
+    </div>
+  </main>
+
+  <div id="app-page" hidden>
+    <header>
+      <strong>Twiggy Genie</strong>
+      <span id="profile"></span>
+      <button id="new-chat" class="link">New chat</button>
+      <button id="logout" class="link">Log out</button>
+    </header>
+    <section id="chat">
+      <div id="messages" aria-live="polite"></div>
+      <form id="chat-form">
+        <input id="chat-input" placeholder="kuch spicy under 300, no peanuts" maxlength="1000" autocomplete="off" aria-label="Message">
+        <button>Send</button>
+      </form>
+    </section>
+    <aside>
+      <section><h2>Cart</h2><div id="cart"></div></section>
+      <section id="order-box" hidden><h2>Order</h2><div id="order"></div></section>
+    </aside>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
