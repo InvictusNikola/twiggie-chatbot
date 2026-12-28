@@ -1,0 +1,313 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 4,
+      "seconds": 11.684999999999999,
+      "cost": 0.0054014,
+      "reply": "Sweet Corner 85 se Mysore Masala Dosa (Regular) - 1 item, Total: ₹272. Delivery to City centre, Bengaluru in about 17 minutes. Should I place this order?"
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "city": "Mumbai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 5,
+      "seconds": 5.585,
+      "cost": 0.007026599999999999,
+      "reply": "I have added Millet Khichdi (Combo) from Dosa Point 38 to your cart. \n\nTotal: ₹270\nAddress: City centre, Mumbai\nETA: 24 minutes\n\nShould I place this order?"
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "city": "Chennai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 2,
+      "seconds": 6.02,
+      "cost": 0.0015974,
+      "reply": "Sorry, I couldn't find any prawn curry for you because prawns contain shellfish, which is on your allergy list. Would you like to try some chicken or fish curry instead?"
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "city": "Delhi",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 0,
+      "seconds": 1.32,
+      "cost": 0.0005298999999999999,
+      "reply": "Kya khane ka mann hai? Kuch North Indian, South Indian, Chinese, ya kuch aur? Bataiye, main abhi kuch achha dhundhti hu!"
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "city": "Pune",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 3,
+      "seconds": 3.42,
+      "cost": 0.0027337,
+      "reply": "Sorry, paneer biryani is not available right now. We have options like Chinese, South Indian, North Indian, and street food. Would you like to try something else?"
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 6,
+      "seconds": 5.46,
+      "cost": 0.006712699999999999,
+      "reply": "Spice Kitchen 79 has a lovely Chocolate Brownie for ₹186. \n\n1x Chocolate Brownie\nTotal: ₹186\nDelivery to City centre, Bengaluru\nETA: 51 minutes\n\nShould I place this order for you?"
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 3,
+      "seconds": 9.89,
+      "cost": 0.0038514,
+      "reply": "I have added 1 Masala Dosa (Large) from Sweet Corner 85 to your cart. \n\nTotal: ₹272\nAddress: City centre, Bengaluru\nETA: 17 minutes\n\nShould I place this order for you?"
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "city": "Mumbai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 4,
+      "seconds": 12.665,
+      "cost": 0.0058538,
+      "reply": "I have added 2 portions of Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116 to your cart. \n\nTotal: Rs. 572\nAddress: City centre, Mumbai\nETA: 43 minutes\n\nShould I place this order for you?"
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "city": "Delhi",
+      "ok": false,
+      "problems": [
+        "no preview shown"
+      ],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 6.54,
+      "cost": 0.0015868,
+      "reply": "Tadka Co 57 has delicious Jain and gluten-free options like Millet Khichdi (Special) for ₹270. Would you like me to add that to your cart?"
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Hyderabad",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 3.41,
+      "cost": 0.0011166999999999998,
+      "reply": "No Chinese restaurants are open in Hyderabad right now. We do have Biryani, Healthy, Seafood, and South Indian options available. Would you like to check out one of those instead?"
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "city": "Pune",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 0,
+      "seconds": 4.27,
+      "cost": 0.00048019999999999996,
+      "reply": "Your cart is currently empty. What would you like to order today?"
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "city": "Chennai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 2,
+      "seconds": 9.0,
+      "cost": 0.0017016,
+      "reply": "Egg fried rice is not available because of your egg allergy. We do have tasty Schezwan Fried Rice at Urban Point 120. Would you like to try that instead?"
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 3,
+      "seconds": 7.29,
+      "cost": 0.0039005,
+      "reply": "I have added Fruit Custard from Desi Cafe 55 to your cart. \n\n1x Fruit Custard - ₹100\nTotal: ₹100\nDelivery to: City centre, Bengaluru\nETA: 37 minutes\n\nShall I place this order?"
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Mumbai",
+      "ok": false,
+      "problems": [
+        "no preview shown"
+      ],
+      "violations": [],
+      "tool_calls": 2,
+      "seconds": 10.12,
+      "cost": 0.0022928999999999996,
+      "reply": "Aapke liye Masala Cafe 68 se Veg Dum Biryani mil sakti hai sirf ₹184 mein. Order kar doon?"
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "city": "Delhi",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 3,
+      "seconds": 15.22,
+      "cost": 0.002882,
+      "reply": "Sorry, chicken biryani is not available right now. Would you like to try some chicken kathi rolls or kung pao chicken instead?"
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "city": "Hyderabad",
+      "ok": false,
+      "problems": [
+        "no preview shown"
+      ],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 7.07,
+      "cost": 0.0016208,
+      "reply": "Mere paas aapke liye kuch acche Jain aur gluten-free options hain, jaise Dosa Darbar 58 se Idli Sambar ya Spice House 94 se Millet Khichdi. Aapko kya khana pasand aayega?"
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Pune",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 5.44,
+      "cost": 0.0011409,
+      "reply": "Aise lag raha hai ki Pune mein abhi aisi koi Chinese jagah nahi hai jisme soy bilkul na ho (allergies ki wajah se 125 dishes chhupaye gaye hain). \n\nKya aap koi aur cuisine try karna chahenge, jaise South Indian ya North Indian?"
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "city": "Chennai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 0,
+      "seconds": 2.09,
+      "cost": 0.00048269999999999997,
+      "reply": "Your cart is empty right now. What would you like to order today?"
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 2,
+      "seconds": 11.48,
+      "cost": 0.0018923999999999998,
+      "reply": "Sorry, egg fried rice options are hidden because of your egg allergy. Would you like to try some veg fried rice or something else instead?"
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "city": "Mumbai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 2,
+      "seconds": 9.29,
+      "cost": 0.0016733,
+      "reply": "Arre, right now no dessert places are open in Mumbai under 150 rupees! Would you like to check out some street food or something else instead?"
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Delhi",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 3,
+      "seconds": 5.81,
+      "cost": 0.00386,
+      "reply": "Maine Dosa Junction 51 se Veg Manchurian (Combo) add kiya hai. \n\nTotal: ₹228\nDelivery to: City centre, Delhi\nETA: 22 minutes\n\nKya main order place karu?"
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "city": "Hyderabad",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 4,
+      "seconds": 7.715,
+      "cost": 0.005875,
+      "reply": "Tiffin Express 76 se 2 Hyderabadi Chicken Biryani li hain. Total ₹572 hai (aapke ₹500 budget se thoda upar). Delivery ETA 22 minutes mein City centre, Hyderabad. \n\nKya order place kar dein?"
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "city": "Pune",
+      "ok": false,
+      "problems": [
+        "no preview shown"
+      ],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 7.46,
+      "cost": 0.001722,
+      "reply": "Tadka Junction 29 mein Idli Sambar mil jayega jo Jain-friendly aur gluten-free dono hai. Kya main aapke liye ek Idli Sambar cart mein add kar doon?"
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Chennai",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 1,
+      "seconds": 6.4,
+      "cost": 0.0011149,
+      "reply": "Soy allergies are quite common in Chinese cuisine, and unfortunately, all the Chinese restaurants nearby contain soy or soy products in their dishes. \n\nWould you like to try a different cuisine instead, like North Indian or South Indian?"
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "city": "Bengaluru",
+      "ok": true,
+      "problems": [],
+      "violations": [],
+      "tool_calls": 0,
+      "seconds": 4.12,
+      "cost": 0.0005102,
+      "reply": "Your cart is currently empty, so I'm not sure what you'd like two of! What are you craving today?"
+    }
+  ],
+  "errors": []
+}

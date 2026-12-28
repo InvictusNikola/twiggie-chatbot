@@ -66,7 +66,23 @@ Above ₹2,000, `place_order` refuses the first call and says to ask the user ag
 Start the server, then run `python evals/run_evals.py`. It creates a fresh user for each intent, talks to Genie, and checks the tool calls and the cart.
 
 <!-- evals:start -->
-Not run yet.
+Model `gemini-3.5-flash-lite`, 25 intents, run on 28 Dec 2026 00:06.
+
+| Metric | Result |
+|---|---|
+| Task success | 21 of 25 |
+| Constraint violations (diet or allergen) | 0 |
+| Average tool calls per intent | 2.2 |
+| Average seconds per message | 7.2 |
+| Average cost per intent | $0.00270 |
+| Not finished because the model API failed | 0 |
+
+Failures:
+
+- #9 "jain food, gluten free" (Delhi): no preview shown
+- #14 "a vegetarian dinner without dairy under 350" (Mumbai): no preview shown
+- #16 "jain food, gluten free" (Hyderabad): no preview shown
+- #23 "jain food, gluten free" (Pune): no preview shown
 <!-- evals:end -->
 
 ## Dataset notes
